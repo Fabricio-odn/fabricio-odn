@@ -10,6 +10,12 @@
 
 </div>
 
+---
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Fabricio-odn/fabricio-odn/output/github-contribution-grid-snake.svg" alt="Animação da cobrinha no gráfico de contribuições do GitHub" />
+</div>
+
 <hr>
 
 ```ansi
